@@ -1,0 +1,6 @@
+{
+  "name": "Ẩm Thực Đắk Lắk",
+  "description": "Khám phá Top 5 quán ăn ngon nổi tiếng, đặc sản trứ danh và hương vị đặc trưng của vùng đất Tây Nguyên tại Đắk Lắk — thực hiện bởi Nhóm 9, Tin học 12A7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

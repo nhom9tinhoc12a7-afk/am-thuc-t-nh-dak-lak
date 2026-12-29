@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ẩm Thực Đắk Lắk — Top 5 Quán Ăn Ngon Nổi Tiếng</title>
+    <meta
+      name="description"
+      content="Khám phá Top 5 quán ăn ngon nổi tiếng tại Đắk Lắk cùng những đặc sản đậm đà bản sắc Tây Nguyên: bún đỏ, cơm niêu, cơm lam, gà nướng Bản Đôn, bò nhúng me và lẩu cá lăng."
+    />
+    <meta property="og:title" content="Ẩm Thực Đắk Lắk — Top 5 Quán Ăn Ngon Nổi Tiếng" />
+    <meta
+      property="og:description"
+      content="Khám phá Top 5 quán ăn ngon nổi tiếng, đặc sản trứ danh và hương vị đặc trưng của vùng đất Tây Nguyên tại Đắk Lắk."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/images/hero-dak-lak.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#4A2C1D" />
+
+    <!-- Phông chữ hỗ trợ đầy đủ tiếng Việt (tự dùng phông hệ thống dự phòng nếu ngoại tuyến) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#top-quan-an">Chuyển đến Top 5 quán ăn</a>
+
+    <!-- PHẦN 1: HEADER -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#trang-chu" class="brand-logo" aria-label="Ẩm Thực Đắk Lắk - Trang chủ">
+          ẨM THỰC ĐẮK LẮK
+        </a>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+          <a href="#trang-chu" class="nav-link active">Trang chủ</a>
+          <a href="#gioi-thieu" class="nav-link">Giới thiệu</a>
+          <a href="#top-quan-an" class="nav-link">Top 5 quán ăn</a>
+          <a href="#dac-san" class="nav-link">Đặc sản</a>
+          <a href="#lien-he" class="nav-link">Liên hệ</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#top-quan-an" class="btn btn-primary btn-sm header-cta">Khám phá ngay</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Mở menu điều hướng"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu responsive trên điện thoại -->
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng trên điện thoại" hidden>
+        <div class="container mobile-menu-inner">
+          <a href="#trang-chu" class="mobile-nav-link">Trang chủ</a>
+          <a href="#gioi-thieu" class="mobile-nav-link">Giới thiệu</a>
+          <a href="#top-quan-an" class="mobile-nav-link">Top 5 quán ăn</a>
+          <a href="#dac-san" class="mobile-nav-link">Đặc sản</a>
+          <a href="#thu-vien" class="mobile-nav-link">Thư viện ảnh</a>
+          <a href="#lien-he" class="mobile-nav-link">Liên hệ</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- PHẦN 2: BANNER TRANG CHỦ -->
+      <section class="hero" id="trang-chu" aria-labelledby="hero-title">
+        <div class="hero-media">
+          <img
+            src="./assets/images/hero-dak-lak.jpg"
+            alt="Toàn cảnh đồi cà phê xanh mướt và nhà sàn truyền thống tại Đắk Lắk trong nắng sớm"
+            class="hero-img"
+            decoding="async"
+            fetchpriority="high"
+            data-fallback-title="Buôn Ma Thuột · Đắk Lắk"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <p class="hero-kicker">Bản đồ ẩm thực Tây Nguyên · Buôn Ma Thuột</p>
+          <h1 id="hero-title" class="hero-title">Khám phá thiên đường ẩm thực Đắk Lắk</h1>
+          <p class="hero-subtitle">
+            Khám phá những quán ăn ngon, đặc sản hấp dẫn và hương vị đặc trưng của vùng đất đại
+            ngàn Tây Nguyên.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#top-quan-an" class="btn btn-ochre btn-lg">
+              <span>Khám phá ngay</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#dac-san" class="hero-secondary-link">Xem đặc sản Tây Nguyên</a>
+          </div>
+        </div>
+
+        <div class="hero-strip">
+          <div class="container hero-strip-grid">
+            <div class="strip-item">
+              <span class="strip-label">Vùng ẩm thực</span>
+              <span class="strip-value">Buôn Ma Thuột &amp; Bản Đôn</span>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Gợi ý chọn lọc</span>
+              <span class="strip-value">Top 5 quán ăn tiêu biểu</span>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Món đặc trưng</span>
+              <span class="strip-value">6 đặc sản núi rừng</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHẦN 3: GIỚI THIỆU -->
+      <section class="section intro-section" id="gioi-thieu" aria-labelledby="intro-heading">
+        <div class="container intro-grid">
+          <div class="intro-text reveal">
+            <p class="section-kicker">Giới thiệu</p>
+            <h2 id="intro-heading" class="section-title">
+              Hương vị mộc mạc từ đất đỏ bazan và đại ngàn
+            </h2>
+            <p class="intro-lead drop-cap">
+              Ẩm thực Đắk Lắk là sự giao thoa độc đáo giữa nguyên liệu núi rừng tự nhiên và nét
+              văn hóa ẩm thực của cộng đồng các dân tộc Tây Nguyên. Không cầu kỳ trong hình thức,
+              mỗi món ăn nơi đây đều giữ trọn vị thơm nồng của sả, ớt rừng, hạt điều, mật ong và
+              hơi ấm của bếp lửa nhà sàn.
+            </p>
+            <p class="intro-body">
+              Từ ly cà phê Buôn Ma Thuột đậm đà buổi sớm, tô bún đỏ nghi ngút khói lúc phố lên đèn,
+              đến gà nướng Bản Đôn chấm muối ớt sả, cơm lam dẻo thơm trong ống nứa, chảo bò nhúng me
+              chua ngọt hay nồi lẩu cá lăng sông Sêrêpốk tươi rói — mỗi hương vị đều để lại dấu ấn
+              khó quên với thực khách gần xa.
+            </p>
+
+            <div class="intro-notes">
+              <div class="intro-note-item">
+                <span class="intro-note-num">01</span>
+                <div>
+                  <h3>Nguyên liệu bản địa</h3>
+                  <p>Cà đắng, lá bép, rau rừng, gà thả vườn và cá lăng sông Sêrêpốk.</p>
+                </div>
+              </div>
+              <div class="intro-note-item">
+                <span class="intro-note-num">02</span>
+                <div>
+                  <h3>Nấu nướng truyền thống</h3>
+                  <p>Nướng than hồng, cơm niêu đất, cơm lam ống nứa và sốt me sánh đậm.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="intro-media reveal">
+            <div class="intro-img-frame">
+              <img
+                src="./assets/images/com-nieu.jpg"
+                alt="Mâm cơm niêu cháy giòn kèm cơm lam ống nứa và cá kho tộ trên bàn gỗ mộc"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Ẩm thực truyền thống Tây Nguyên"
+              />
+            </div>
+            <figcaption class="figure-caption">
+              Sự kết hợp mộc mạc giữa cơm niêu đất, cơm lam ống tre và các món kho dân dã tại Buôn
+              Ma Thuột.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Đường họa tiết thổ cẩm Tây Nguyên tinh giản -->
+        <div class="container woven-divider-wrap" aria-hidden="true">
+          <svg class="woven-divider" viewBox="0 0 600 16" fill="none" preserveAspectRatio="xMidYMid meet">
+            <line x1="0" y1="8" x2="255" y2="8" stroke="currentColor" stroke-width="1" stroke-opacity="0.28" />
+            <polygon points="274,8 282,2 290,8 282,14" stroke="currentColor" stroke-width="1.2" fill="none" />
+            <polygon points="292,8 300,1 308,8 300,15" fill="currentColor" fill-opacity="0.8" />
+            <polygon points="310,8 318,2 326,8 318,14" stroke="currentColor" stroke-width="1.2" fill="none" />
+            <line x1="345" y1="8" x2="600" y2="8" stroke="currentColor" stroke-width="1" stroke-opacity="0.28" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- PHẦN 4: TOP 5 QUÁN ĂN NGON -->
+      <section class="section restaurants-section" id="top-quan-an" aria-labelledby="top5-heading">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <p class="section-kicker">Gợi ý địa điểm</p>
+              <h2 id="top5-heading" class="section-title">Top 5 quán ăn ngon nổi tiếng tại Đắk Lắk</h2>
+              <p class="section-desc">
+                Năm địa chỉ tiêu biểu gắn với năm món ngon trứ danh của Buôn Ma Thuột và Bản Đôn.
+                <em>Lưu ý: Địa chỉ, giờ mở cửa và mức giá được tổng hợp từ nguồn công khai để tham
+                khảo và có thể thay đổi theo thời điểm.</em>
+              </p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Lọc quán ăn theo loại món">
+              <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                Tất cả (5)
+              </button>
+              <button type="button" class="filter-btn" data-filter="nuoc-lau" role="tab" aria-selected="false">
+                Món nước &amp; Lẩu
+              </button>
+              <button type="button" class="filter-btn" data-filter="com-nuong" role="tab" aria-selected="false">
+                Cơm &amp; Gà nướng
+              </button>
+              <button type="button" class="filter-btn" data-filter="mon-chao" role="tab" aria-selected="false">
+                Món chảo nóng
+              </button>
+            </div>
+          </div>
+
+          <div class="restaurant-grid" id="restaurant-grid">
+            <!-- Thẻ 1 (nổi bật) -->
+            <article class="restaurant-card card-featured reveal" data-category="nuoc-lau" data-id="bun-do">
+              <div class="card-media">
+                <img
+                  src="./assets/images/bun-do.jpg"
+                  alt="Tô bún đỏ Buôn Ma Thuột nóng hổi với sợi bún đỏ cam, riêu cua, trứng cút và rau cải thái nhỏ"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback-title="Bún đỏ Cô Thúy"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">01 · Món nước đường phố · Buôn Ma Thuột</p>
+                <h3 class="card-title">Bún đỏ Cô Thúy</h3>
+                <p class="card-desc">
+                  Quán bún đỏ lâu đời gắn với khu “phố bún đỏ” quen thuộc của người dân Buôn Ma
+                  Thuột. Sợi bún to dai thấm màu điều tự nhiên, chan nước dùng ninh xương đậm vị
+                  cùng riêu cua đồng, trứng cút và rau cải xanh thái sợi.
+                </p>
+
+                <dl class="card-info-list">
+                  <div>
+                    <dt>Địa chỉ</dt>
+                    <dd>Số 01 Phan Đình Giót (ngã tư Phan Đình Giót – Lê Hồng Phong), TP. Buôn Ma Thuột</dd>
+                  </div>
+                  <div>
+                    <dt>Món nổi bật</dt>
+                    <dd>Bún đỏ truyền thống (riêu cua, trứng cút, chả, sườn)</dd>
+                  </div>
+                  <div>
+                    <dt>Giá tham khảo</dt>
+                    <dd class="tabular-nums">20.000đ – 40.000đ / tô</dd>
+                  </div>
+                </dl>
+
+                <div class="card-actions">
+                  <button type="button" class="btn btn-primary btn-detail" data-id="bun-do">
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Bun+do+Co+Thuy+01+Phan+Dinh+Giot+Buon+Ma+Thuot+Dak+Lak"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    <span>Chỉ đường</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Thẻ 2 -->
+            <article class="restaurant-card reveal" data-category="com-nuong" data-id="com-nieu">
+              <div class="card-media">
+                <img
+                  src="./assets/images/com-nieu.jpg"
+                  alt="Cơm niêu cháy giòn và cơm lam ống tre dùng cùng cá kho tộ tại Cơm Niêu Phố Cổ"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback-title="Cơm Niêu Phố Cổ"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">02 · Cơm niêu &amp; Cơm lam · Buôn Ma Thuột</p>
+                <h3 class="card-title">Cơm Niêu Phố Cổ</h3>
+                <p class="card-desc">
+                  Không gian ấm cúng mang nét hoài cổ với bàn ghế mây tre. Quán phục vụ cơm niêu đất
+                  cháy giòn cùng cơm lam và nhiều món đặc sản Tây Nguyên như gỏi cà đắng cá khô, lá
+                  bép xào tỏi.
+                </p>
+
+                <dl class="card-info-list">
+                  <div>
+                    <dt>Địa chỉ</dt>
+                    <dd>Số 173 Hai Bà Trưng, TP. Buôn Ma Thuột, Đắk Lắk</dd>
+                  </div>
+                  <div>
+                    <dt>Món nổi bật</dt>
+                    <dd>Cơm niêu, gà nướng cơm lam, cá lóc kho tộ, gỏi cà đắng</dd>
+                  </div>
+                  <div>
+                    <dt>Giá tham khảo</dt>
+                    <dd class="tabular-nums">Cơm niêu ~40.000đ · Món kèm 70.000đ – 200.000đ</dd>
+                  </div>
+                </dl>
+
+                <div class="card-actions">
+                  <button type="button" class="btn btn-primary btn-detail" data-id="com-nieu">
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Com+Nieu+Pho+Co+173+Hai+Ba+Trung+Buon+Ma+Thuot+Dak+Lak"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    <span>Chỉ đường</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Thẻ 3 -->
+            <article class="restaurant-card reveal" data-category="com-nuong" data-id="ga-nuong">
+              <div class="card-media">
+                <img
+                  src="./assets/images/ga-nuong.jpg"
+                  alt="Gà nướng Bản Đôn vàng ươm đặt trên lá chuối xanh kèm cơm lam ống nứa và muối ớt sả"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback-title="Gà nướng Bản Đôn"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">03 · Đặc sản nhà sàn · Huyện Buôn Đôn</p>
+                <h3 class="card-title">Khu du lịch sinh thái Bản Đôn (Thanh Hà)</h3>
+                <p class="card-desc">
+                  Trải nghiệm thưởng thức gà tơ thả vườn nướng than hồng ngay trong không gian nhà
+                  sàn mộc mạc. Thịt gà săn ngọt ăn kèm cơm lam ống nứa dẻo thơm và muối ớt sả xanh
+                  đúng điệu núi rừng.
+                </p>
+
+                <dl class="card-info-list">
+                  <div>
+                    <dt>Địa chỉ</dt>
+                    <dd>Buôn N'dréch, xã Ea Huar, huyện Buôn Đôn, tỉnh Đắk Lắk</dd>
+                  </div>
+                  <div>
+                    <dt>Món nổi bật</dt>
+                    <dd>Gà nướng Bản Đôn, cơm lam, gỏi hoa chuối rừng</dd>
+                  </div>
+                  <div>
+                    <dt>Giá tham khảo</dt>
+                    <dd class="tabular-nums">Gà nướng 200.000đ – 300.000đ/con · Cơm lam 10.000đ – 15.000đ/ống</dd>
+                  </div>
+                </dl>
+
+                <div class="card-actions">
+                  <button type="button" class="btn btn-primary btn-detail" data-id="ga-nuong">
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Khu+du+lich+sinh+thai+Ban+Don+Thanh+Ha+Ea+Huar+Buon+Don+Dak+Lak"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    <span>Chỉ đường</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Thẻ 4 -->
+            <article class="restaurant-card reveal" data-category="mon-chao" data-id="bo-nhung-me">
+              <div class="card-media">
+                <img
+                  src="./assets/images/bo-nhung-me.jpg"
+                  alt="Chảo bò nhúng me nóng hổi tại Cà Te Quán kèm đĩa rau rừng tươi và bánh mì giòn"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback-title="Cà Te Quán"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">04 · Món chảo nóng · Buôn Ma Thuột</p>
+                <h3 class="card-title">Cà Te Quán (Bò nhúng me)</h3>
+                <p class="card-desc">
+                  Địa chỉ quen thuộc khi nhắc đến bò nhúng me phố núi. Nước sốt me chua thanh quyện
+                  bơ tỏi thơm béo sôi xèo xèo trên chảo gang, ăn cùng thịt thăn bò mềm ngọt, rau
+                  rừng tươi và bánh mì nóng giòn.
+                </p>
+
+                <dl class="card-info-list">
+                  <div>
+                    <dt>Địa chỉ</dt>
+                    <dd>Số 57 Nguyễn Khuyến, P. Tân Lợi, TP. Buôn Ma Thuột</dd>
+                  </div>
+                  <div>
+                    <dt>Món nổi bật</dt>
+                    <dd>Bò nhúng me sốt bơ tỏi kèm rau rừng và bánh mì</dd>
+                  </div>
+                  <div>
+                    <dt>Giá tham khảo</dt>
+                    <dd class="tabular-nums">50.000đ – 250.000đ (phần chảo ~120.000đ – 150.000đ)</dd>
+                  </div>
+                </dl>
+
+                <div class="card-actions">
+                  <button type="button" class="btn btn-primary btn-detail" data-id="bo-nhung-me">
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Ca+Te+Quan+57+Nguyen+Khuyen+Buon+Ma+Thuot+Dak+Lak"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    <span>Chỉ đường</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Thẻ 5 -->
+            <article class="restaurant-card reveal" data-category="nuoc-lau" data-id="lau-ca-lang">
+              <div class="card-media">
+                <img
+                  src="./assets/images/lau-ca-lang.jpg"
+                  alt="Nồi lẩu cá lăng sông Sêrêpốk nấu măng chua nghi ngút khói kèm bún tươi và rau thơm"
+                  loading="lazy"
+                  decoding="async"
+                  data-fallback-title="Lẩu cá lăng Mỹ Lan"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">05 · Đặc sản sông nước · Hòa Phú</p>
+                <h3 class="card-title">Lẩu Cá Lăng Sông Sêrêpốk – Mỹ Lan</h3>
+                <p class="card-desc">
+                  Quán nổi tiếng với nguồn cá lăng tươi sống vùng sông Sêrêpốk. Thịt cá săn chắc, ít
+                  xương dăm, da giòn béo tự nhiên, hòa quyện trong nước lẩu chua thanh cùng măng
+                  chua, cà chua và thì là thơm ngát.
+                </p>
+
+                <dl class="card-info-list">
+                  <div>
+                    <dt>Địa chỉ</dt>
+                    <dd>Số 112 Quốc lộ 14, xã Hòa Phú, TP. Buôn Ma Thuột</dd>
+                  </div>
+                  <div>
+                    <dt>Món nổi bật</dt>
+                    <dd>Lẩu cá lăng sông Sêrêpốk nấu măng chua kèm rau rừng</dd>
+                  </div>
+                  <div>
+                    <dt>Giá tham khảo</dt>
+                    <dd class="tabular-nums">200.000đ – 300.000đ / người (theo cân nặng cá)</dd>
+                  </div>
+                </dl>
+
+                <div class="card-actions">
+                  <button type="button" class="btn btn-primary btn-detail" data-id="lau-ca-lang">
+                    Xem chi tiết
+                  </button>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Lau+ca+lang+song+Serepok+My+Lan+112+QL14+Hoa+Phu+Buon+Ma+Thuot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    <span>Chỉ đường</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="empty-filter-msg" id="empty-filter-msg" hidden>
+            Không tìm thấy quán ăn phù hợp với mục đã chọn.
+          </p>
+        </div>
+      </section>
+
+      <!-- PHẦN 5: ĐẶC SẢN ĐẮK LẮK -->
+      <section class="section specialties-section" id="dac-san" aria-labelledby="specialty-heading">
+        <div class="container">
+          <div class="section-heading-center reveal">
+            <p class="section-kicker">Tinh hoa vùng đất bazan</p>
+            <h2 id="specialty-heading" class="section-title">Đặc sản Đắk Lắk</h2>
+            <p class="section-desc">
+              Sáu món đặc sản và thức uống làm nên bản sắc riêng biệt của thủ phủ cà phê Tây Nguyên.
+            </p>
+          </div>
+
+          <div class="specialty-grid">
+            <!-- 1. Cà phê Buôn Ma Thuột (minh họa nghệ thuật vector SVG sắc nét, 0 lỗi tải ảnh) -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media specialty-art art-coffee" role="img" aria-label="Minh họa phin cà phê và hạt cà phê Buôn Ma Thuột">
+                <svg viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="160" cy="110" r="82" stroke="#D9B27A" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6" />
+                  <!-- Hơi nóng -->
+                  <path d="M142 54 C138 42, 148 36, 144 24" stroke="#E8C99B" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+                  <path d="M160 50 C156 38, 166 30, 162 18" stroke="#E8C99B" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+                  <path d="M178 54 C174 42, 184 36, 180 24" stroke="#E8C99B" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+                  <!-- Nắp phin -->
+                  <rect x="130" y="64" width="60" height="6" rx="3" fill="#D9B27A" />
+                  <circle cx="160" cy="60" r="5" fill="#D9B27A" />
+                  <!-- Thân phin -->
+                  <path d="M134 72 H186 L181 112 H139 L134 72Z" stroke="#E8C99B" stroke-width="2.2" fill="#3B2316" />
+                  <line x1="126" y1="112" x2="194" y2="112" stroke="#D9B27A" stroke-width="3" stroke-linecap="round" />
+                  <!-- Giọt cà phê -->
+                  <path d="M160 118 C160 118 155 127 155 130 A5 5 0 0 0 165 130 C165 127 160 118 160 118Z" fill="#D9B27A" />
+                  <!-- Ly thủy tinh cà phê -->
+                  <path d="M136 138 H184 L179 182 Q178 188 172 188 H148 Q142 188 141 182 L136 138Z" stroke="#E8C99B" stroke-width="2.2" fill="#2A170E" />
+                  <path d="M139 154 H181 L178 180 Q177 185 172 185 H148 Q143 185 142 180 L139 154Z" fill="#6F3D1E" />
+                  <!-- Hạt cà phê hai bên -->
+                  <g transform="translate(86,158) rotate(-28)">
+                    <ellipse rx="13" ry="18" fill="#5A301A" stroke="#D9B27A" stroke-width="1.4" />
+                    <path d="M0 -16 C-4 -6, 4 6, 0 16" stroke="#24130B" stroke-width="2" stroke-linecap="round" />
+                  </g>
+                  <g transform="translate(234,152) rotate(32)">
+                    <ellipse rx="12" ry="17" fill="#5A301A" stroke="#D9B27A" stroke-width="1.4" />
+                    <path d="M0 -15 C4 -5, -4 5, 0 15" stroke="#24130B" stroke-width="2" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Thức uống biểu tượng</p>
+                <h3>Cà phê Buôn Ma Thuột</h3>
+                <p>
+                  Trồng trên vùng đất đỏ bazan màu mỡ, cà phê Robusta Buôn Ma Thuột nổi tiếng với
+                  hương thơm nồng nàn, vị đắng thanh đậm đà và hậu ngọt sâu lắng khi pha phin.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. Gà nướng Bản Đôn -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media">
+                <img
+                  src="./assets/images/ga-nuong.jpg"
+                  alt="Gà nướng Bản Đôn vàng giòn trên lá chuối xanh"
+                  loading="lazy"
+                  decoding="async"
+                  style="object-position: 45% 50%;"
+                  data-fallback-title="Gà nướng Bản Đôn"
+                />
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Món nướng núi rừng</p>
+                <h3>Gà nướng Bản Đôn</h3>
+                <p>
+                  Gà ta thả vườn được tẩm ướp nước sả, mật ong rừng và gia vị bản địa, nướng chậm
+                  trên than hồng đến khi lớp da vàng giòn bóng mượt, thịt bên trong ngọt chắc.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. Cơm lam -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media">
+                <img
+                  src="./assets/images/com-nieu.jpg"
+                  alt="Cơm lam nướng trong ống tre nứa dẻo thơm"
+                  loading="lazy"
+                  decoding="async"
+                  style="object-position: 22% 85%;"
+                  data-fallback-title="Cơm lam"
+                />
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Gạo nếp nương</p>
+                <h3>Cơm lam</h3>
+                <p>
+                  Gạo nếp nương ngâm nước suối rồi nén chặt vào ống tre non hoặc nứa tươi, nướng
+                  chín trên bếp lửa. Khi chẻ ống, hạt cơm dẻo thơm phảng phất mùi tre cháy dịu nhẹ.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. Bún đỏ -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media">
+                <img
+                  src="./assets/images/bun-do.jpg"
+                  alt="Bún đỏ Buôn Ma Thuột đặc sản buổi chiều tối"
+                  loading="lazy"
+                  decoding="async"
+                  style="object-position: 50% 55%;"
+                  data-fallback-title="Bún đỏ"
+                />
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Ẩm thực đường phố</p>
+                <h3>Bún đỏ</h3>
+                <p>
+                  Món ăn gắn liền với buổi tối se lạnh nơi phố núi. Sợi bún cỡ lớn ánh đỏ cam từ
+                  màu hạt điều, quyện nước dùng riêu cua béo ngậy, trứng cút và rau cải tươi mát.
+                </p>
+              </div>
+            </article>
+
+            <!-- 5. Rượu cần (minh họa nghệ thuật vector SVG sắc nét) -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media specialty-art art-ruou" role="img" aria-label="Minh họa ché rượu cần Tây Nguyên truyền thống">
+                <svg viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="160" cy="118" r="76" stroke="#DFC086" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6" />
+                  <!-- Cần trúc cong -->
+                  <path d="M148 88 C132 58, 102 46, 80 54" stroke="#E5C890" stroke-width="3" stroke-linecap="round" fill="none" />
+                  <path d="M172 88 C188 58, 218 46, 240 54" stroke="#E5C890" stroke-width="3" stroke-linecap="round" fill="none" />
+                  <path d="M160 88 C158 56, 162 34, 166 20" stroke="#DFC086" stroke-width="2.6" stroke-linecap="round" fill="none" />
+                  <!-- Lá bịt miệng ché -->
+                  <path d="M138 88 Q160 76 182 88" stroke="#8FB89A" stroke-width="2.2" fill="#2A583E" />
+                  <!-- Thân ché gốm cổ -->
+                  <path d="M140 88 L142 100 C118 112, 112 140, 126 172 C131 184, 138 190, 144 192 H176 C182 190, 189 184, 194 172 C208 140, 202 112, 178 100 L180 88 Z" fill="#683D22" stroke="#E5C890" stroke-width="2" />
+                  <!-- Vành miệng ché -->
+                  <rect x="136" y="84" width="48" height="7" rx="3.5" fill="#8A5633" stroke="#E5C890" stroke-width="1.5" />
+                  <!-- Hoa văn thổ cẩm trên thân ché -->
+                  <path d="M123 128 H197" stroke="#DFC086" stroke-width="1.4" opacity="0.8" />
+                  <path d="M122 152 H198" stroke="#DFC086" stroke-width="1.4" opacity="0.8" />
+                  <path d="M132 140 L140 132 L148 140 L140 148 Z" fill="#DFC086" fill-opacity="0.7" />
+                  <path d="M152 140 L160 132 L168 140 L160 148 Z" fill="#DFC086" fill-opacity="0.9" />
+                  <path d="M172 140 L180 132 L188 140 L180 148 Z" fill="#DFC086" fill-opacity="0.7" />
+                  <!-- Tai ché -->
+                  <path d="M128 112 C118 112, 116 124, 124 126" stroke="#E5C890" stroke-width="2" fill="none" />
+                  <path d="M192 112 C202 112, 204 124, 196 126" stroke="#E5C890" stroke-width="2" fill="none" />
+                </svg>
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Văn hóa cộng đồng</p>
+                <h3>Rượu cần</h3>
+                <p>
+                  Thức uống truyền thống ủ men lá rừng trong ché gốm cùng nếp hoặc bắp, gắn liền
+                  với những buổi sum họp, lễ hội cồng chiêng và lòng hiếu khách của người Tây Nguyên.
+                </p>
+              </div>
+            </article>
+
+            <!-- 6. Cá lăng Tây Nguyên -->
+            <article class="specialty-card reveal">
+              <div class="specialty-media">
+                <img
+                  src="./assets/images/lau-ca-lang.jpg"
+                  alt="Đặc sản cá lăng sông Sêrêpốk nấu lẩu măng chua"
+                  loading="lazy"
+                  decoding="async"
+                  style="object-position: 50% 55%;"
+                  data-fallback-title="Cá lăng Tây Nguyên"
+                />
+              </div>
+              <div class="specialty-body">
+                <p class="specialty-tag">Đặc sản sông Sêrêpốk</p>
+                <h3>Cá lăng Tây Nguyên</h3>
+                <p>
+                  Loài cá da trơn sống ở vùng nước chảy xiết nên thịt trắng săn chắc, ngọt đậm và
+                  béo ngậy. Cá lăng ngon nhất khi nấu lẩu măng chua, nướng riềng mẻ hoặc om chuối đậu.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHẦN 6: THƯ VIỆN HÌNH ẢNH -->
+      <section class="section gallery-section" id="thu-vien" aria-labelledby="gallery-heading">
+        <div class="container">
+          <div class="section-heading-center reveal">
+            <p class="section-kicker">Khoảnh khắc ẩm thực &amp; thiên nhiên</p>
+            <h2 id="gallery-heading" class="section-title">Thư viện hình ảnh Đắk Lắk</h2>
+            <p class="section-desc">
+              Nhấp vào từng bức ảnh để xem phóng to trọn vẹn khung hình món ngon và cảnh sắc đại ngàn.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <button
+              type="button"
+              class="gallery-item gallery-wide reveal"
+              data-index="0"
+              data-src="./assets/images/hero-dak-lak.jpg"
+              data-caption="Đồi cà phê xanh mướt và nhà sàn truyền thống trong nắng sớm Đắk Lắk."
+              aria-label="Xem ảnh lớn: Đồi cà phê và nhà sàn Đắk Lắk"
+            >
+              <img
+                src="./assets/images/hero-dak-lak.jpg"
+                alt="Toàn cảnh đồi cà phê Đắk Lắk và nhà sàn trong sương sớm"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Cảnh đẹp Đắk Lắk"
+              />
+              <span class="gallery-caption">Sắc xanh đại ngàn và đồi cà phê Buôn Ma Thuột</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-index="1"
+              data-src="./assets/images/bun-do.jpg"
+              data-caption="Bún đỏ Buôn Ma Thuột — tô bún nóng hổi đậm hương vị phố núi về đêm."
+              aria-label="Xem ảnh lớn: Bún đỏ Buôn Ma Thuột"
+            >
+              <img
+                src="./assets/images/bun-do.jpg"
+                alt="Tô bún đỏ Buôn Ma Thuột với riêu cua và trứng cút"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Bún đỏ"
+              />
+              <span class="gallery-caption">Bún đỏ Buôn Ma Thuột nóng hổi</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-index="2"
+              data-src="./assets/images/ga-nuong.jpg"
+              data-caption="Gà nướng Bản Đôn ăn kèm cơm lam ống nứa và muối ớt sả xanh."
+              aria-label="Xem ảnh lớn: Gà nướng Bản Đôn"
+            >
+              <img
+                src="./assets/images/ga-nuong.jpg"
+                alt="Gà nướng Bản Đôn và cơm lam trên lá chuối"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Gà nướng Bản Đôn"
+              />
+              <span class="gallery-caption">Gà nướng Bản Đôn &amp; cơm lam</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-index="3"
+              data-src="./assets/images/com-nieu.jpg"
+              data-caption="Cơm niêu cháy giòn cùng cá kho tộ và rau rừng Tây Nguyên."
+              aria-label="Xem ảnh lớn: Cơm niêu Tây Nguyên"
+            >
+              <img
+                src="./assets/images/com-nieu.jpg"
+                alt="Cơm niêu đất cùng cơm lam và cá kho tộ"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Cơm niêu"
+              />
+              <span class="gallery-caption">Mâm cơm niêu &amp; cơm lam dân dã</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-index="4"
+              data-src="./assets/images/bo-nhung-me.jpg"
+              data-caption="Chảo bò nhúng me sôi xèo xèo ăn cùng rau rừng và bánh mì giòn."
+              aria-label="Xem ảnh lớn: Bò nhúng me"
+            >
+              <img
+                src="./assets/images/bo-nhung-me.jpg"
+                alt="Bò nhúng me chảo gang kèm rau rừng và bánh mì"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Bò nhúng me"
+              />
+              <span class="gallery-caption">Bò nhúng me đậm vị bơ tỏi</span>
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-wide reveal"
+              data-index="5"
+              data-src="./assets/images/lau-ca-lang.jpg"
+              data-caption="Lẩu cá lăng sông Sêrêpốk nấu măng chua tươi ngon đặc trưng vùng Tây Nguyên."
+              aria-label="Xem ảnh lớn: Lẩu cá lăng sông Sêrêpốk"
+            >
+              <img
+                src="./assets/images/lau-ca-lang.jpg"
+                alt="Nồi lẩu cá lăng sông Sêrêpốk nấu măng chua"
+                loading="lazy"
+                decoding="async"
+                data-fallback-title="Lẩu cá lăng"
+              />
+              <span class="gallery-caption">Lẩu cá lăng sông Sêrêpốk chua thanh</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PHẦN 7: FOOTER -->
+    <footer class="site-footer" id="lien-he">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#trang-chu" class="footer-logo">ẨM THỰC ĐẮK LẮK</a>
+          <p class="footer-purpose">
+            Website được xây dựng nhằm giới thiệu nét đẹp ẩm thực và văn hóa đặc trưng của tỉnh Đắk
+            Lắk đến bạn bè, học sinh và du khách yêu thích hương vị núi rừng Tây Nguyên.
+          </p>
+          <p class="footer-group">Thực hiện bởi: <strong>NHÓM 9 – TIN HỌC 12A7</strong></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Liên kết nhanh</h3>
+          <ul class="footer-links">
+            <li><a href="#trang-chu">Trang chủ</a></li>
+            <li><a href="#gioi-thieu">Giới thiệu</a></li>
+            <li><a href="#top-quan-an">Top 5 quán ăn</a></li>
+            <li><a href="#dac-san">Đặc sản Đắk Lắk</a></li>
+            <li><a href="#thu-vien">Thư viện hình ảnh</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Kết nối &amp; Lưu ý</h3>
+          <p class="footer-note">
+            Mọi thông tin địa chỉ, giờ mở cửa và mức giá trong website được tổng hợp để tham khảo
+            và có thể thay đổi theo thực tế tại quán.
+          </p>
+          <div class="social-row" aria-label="Liên kết mạng xã hội">
+            <a href="#lien-he" class="social-link" data-social="Facebook" aria-label="Trang Facebook Ẩm thực Đắk Lắk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V10H7.5v3h2.7v8h3.3z" />
+              </svg>
+            </a>
+            <a href="#lien-he" class="social-link" data-social="Instagram" aria-label="Trang Instagram Ẩm thực Đắk Lắk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+              </svg>
+            </a>
+            <a href="#lien-he" class="social-link" data-social="YouTube" aria-label="Kênh YouTube Ẩm thực Đắk Lắk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z" />
+              </svg>
+            </a>
+          </div>
+          <p class="footer-email">Email nhóm: nhom9tinhoc12a7@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; <span id="current-year">2026</span> Ẩm Thực Đắk Lắk — Nhóm 9, Tin học 12A7.</p>
+          <p>Dự án tĩnh HTML5 · CSS3 · JavaScript thuần</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Hộp thoại xem chi tiết quán ăn -->
+    <div
+      class="modal-overlay"
+      id="detail-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog" role="document">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Đóng cửa sổ chi tiết">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="modal-content" id="modal-content">
+          <!-- Nội dung được render bằng JavaScript từ dữ liệu quán -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Hộp xem ảnh lớn (Lightbox) -->
+    <div
+      class="lightbox-overlay"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Trình xem ảnh thư viện"
+      hidden
+    >
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Đóng trình xem ảnh">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Ảnh trước">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="./assets/images/hero-dak-lak.jpg" alt="" />
+        <figcaption class="lightbox-caption">
+          <span id="lightbox-text"></span>
+          <span id="lightbox-counter" class="tabular-nums"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Ảnh tiếp theo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Thông báo nhỏ (toast) không dùng alert() -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Nút quay lại đầu trang -->
+    <button
+      type="button"
+      class="back-to-top"
+      id="back-to-top"
+      aria-label="Quay lại đầu trang"
+      hidden
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
